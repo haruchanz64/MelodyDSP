@@ -1,6 +1,6 @@
 # MelodyRecognitionEngine
 
-Real-time Burst-compiled humming and acoustic instrument melody recognition engine for Unity 6. Players can hum, whistle, play an acoustic instrument into a microphone, or use accessible discrete button inputs; every input modality feeds the same note segmentation, repertoire gating, melody matching, Guided/Learn Mode, and Musical Staff HUD pipeline.
+Real-time Burst-compiled humming and acoustic instrument melody recognition engine for Unity. Players can hum, whistle, play an acoustic instrument into a microphone, or use accessible discrete button inputs; every input modality feeds the same note segmentation, repertoire gating, melody matching, Guided/Learn Mode, and Musical Staff HUD pipeline.
 
 ## Features
 
