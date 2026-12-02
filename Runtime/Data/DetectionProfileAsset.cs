@@ -1,8 +1,8 @@
 using System;
-using MelodyRecognitionEngine.Core;
+using Haru.MelodyDSP.Core;
 using UnityEngine;
 
-namespace MelodyRecognitionEngine.Data
+namespace Haru.MelodyDSP.Data
 {
     /// <summary>
     /// Pure blittable/serializable DSP and note-segmentation configuration.
@@ -191,7 +191,7 @@ namespace MelodyRecognitionEngine.Data
     /// <summary>
     /// ScriptableObject wrapper for swappable Hum, Instrument, Whistle, or Custom DSP profiles.
     /// </summary>
-    [CreateAssetMenu(menuName = "MelodyRecognitionEngine/Detection Profile", fileName = "NewDetectionProfile")]
+    [CreateAssetMenu(menuName = "Haru/MelodyDSP/Detection Profile", fileName = "NewDetectionProfile")]
     public sealed class DetectionProfileAsset : ScriptableObject
     {
         [SerializeField] private DetectionPresetKind presetKind = DetectionPresetKind.Hum;

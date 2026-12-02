@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace MelodyRecognitionEngine.Core
+namespace Haru.MelodyDSP.Core
 {
     /// <summary>
     /// Deterministic pure-C# audio synthesizer for humming, harmonic instruments, whistles,

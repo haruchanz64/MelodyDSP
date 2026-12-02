@@ -1,8 +1,8 @@
 {
-  "name": "com.haruchanz64.melody-recognition-engine",
+  "name": "com.haruchanz64.melodydsp",
   "version": "1.0.1",
-  "displayName": "MelodyRecognitionEngine",
-  "description": "Real-time Burst-compiled humming and acoustic instrument melody recognition engine for Unity. Features YIN/MPM pitch tracking, Hum & Instrument DSP profiles, relative-interval & absolute-pitch matching, unlockable song repertoires, Guided/Learn Mode, player-recorded custom songs, an optional uGUI Musical Staff HUD, and a UI Toolkit Melody Workbench.",
+  "displayName": "Haru MelodyDSP",
+  "description": "Real-time Burst-compiled humming and acoustic instrument melody recognition for Unity with YIN/MPM pitch tracking, relative/absolute matching, staff HUD, and editor debugger.",
   "unity": "6000.0",
   "license": "MIT",
   "keywords": [
@@ -28,18 +28,18 @@
   },
   "samples": [
     {
-      "displayName": "Playable Ocarina Demo",
-      "description": "6-song demo showcasing Hum Mode, Instrument Mode, virtual button fallback, Guided/Learn Mode, custom song recording, and the uGUI Musical Staff HUD.",
+      "displayName": "Haru MelodyDSP",
+      "description": "Real-time Burst-compiled humming and acoustic instrument melody recognition for Unity with YIN/MPM pitch tracking, relative/absolute matching, staff HUD, and editor debugger.",
       "path": "Samples~/OcarinaDemo"
     },
     {
-      "displayName": "InputSystem Virtual Instrument Adapter",
-      "description": "Maps Unity Input System actions or keyboard keys into DiscreteNoteInputSource for accessible non-microphone play.",
+      "displayName": "Haru MelodyDSP",
+      "description": "Real-time Burst-compiled humming and acoustic instrument melody recognition for Unity with YIN/MPM pitch tracking, relative/absolute matching, staff HUD, and editor debugger.",
       "path": "Samples~/InputSystemAdapter"
     },
     {
-      "displayName": "CommonEventsEngine Bridge",
-      "description": "Connects recognized melodies to CommonEventsEngine events/switches and adds custom commands to unlock or teach songs.",
+      "displayName": "Haru MelodyDSP",
+      "description": "Real-time Burst-compiled humming and acoustic instrument melody recognition for Unity with YIN/MPM pitch tracking, relative/absolute matching, staff HUD, and editor debugger.",
       "path": "Samples~/CommonEventsBridge"
     }
   ]

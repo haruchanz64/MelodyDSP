@@ -1,6 +1,6 @@
 using System;
 
-namespace MelodyRecognitionEngine.Core
+namespace Haru.MelodyDSP.Core
 {
     /// <summary>
     /// Built-in acoustic tuning presets for the DSP pitch tracker and note segmenter.

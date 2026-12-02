@@ -1,13 +1,13 @@
 using System;
-using MelodyRecognitionEngine.Core;
-using MelodyRecognitionEngine.Data;
-using MelodyRecognitionEngine.Input;
-using MelodyRecognitionEngine.Matching;
-using MelodyRecognitionEngine.Presentation;
+using Haru.MelodyDSP.Core;
+using Haru.MelodyDSP.Data;
+using Haru.MelodyDSP.Input;
+using Haru.MelodyDSP.Matching;
+using Haru.MelodyDSP.Presentation;
 using UnityEngine;
 using UnityEngine.Events;
 
-namespace MelodyRecognitionEngine.Components
+namespace Haru.MelodyDSP.Components
 {
     /// <summary>Inspector-serializable UnityEvent carrying a boolean state (such as listening started/stopped).</summary>
     [Serializable] public sealed class BoolUnityEvent : UnityEvent<bool> { }

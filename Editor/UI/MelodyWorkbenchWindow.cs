@@ -1,16 +1,16 @@
 using System;
 using System.Collections.Generic;
 using System.Text;
-using MelodyRecognitionEngine.Core;
-using MelodyRecognitionEngine.Data;
-using MelodyRecognitionEngine.Input;
-using MelodyRecognitionEngine.Matching;
+using Haru.MelodyDSP.Core;
+using Haru.MelodyDSP.Data;
+using Haru.MelodyDSP.Input;
+using Haru.MelodyDSP.Matching;
 using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace MelodyRecognitionEngine.Editor.UI
+namespace Haru.MelodyDSP.Editor.UI
 {
     /// <summary>
     /// UI Toolkit Workbench for live microphone DSP tuning, Mic/Piano SongAsset authoring,
@@ -72,7 +72,7 @@ namespace MelodyRecognitionEngine.Editor.UI
         /// <summary>
         /// Opens or focuses the UI Toolkit Melody Workbench window from the Unity Tools menu.
         /// </summary>
-        [MenuItem("Tools/HaruChanZ64/Audio/MelodyRecognitionEngine/Melody Workbench", false, 120)]
+        [MenuItem("Tools/Haru/Audio/MelodyDSP/Melody Workbench", false, 120)]
         public static void OpenWindow()
         {
             var window = GetWindow<MelodyWorkbenchWindow>();
@@ -155,7 +155,7 @@ namespace MelodyRecognitionEngine.Editor.UI
             left.style.flexGrow = 1;
             left.style.flexShrink = 1;
             left.style.minWidth = 0;
-            var title = new Label("MelodyRecognitionEngine Workbench");
+            var title = new Label("Haru.MelodyDSP Workbench");
             title.AddToClassList("mre-title");
             var sub = new Label("Burst YIN Pitch Tuner • Mic/Piano Song Authoring • Dry-Run Simulator");
             sub.AddToClassList("mre-subtitle");

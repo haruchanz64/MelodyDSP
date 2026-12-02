@@ -1,9 +1,9 @@
 using System;
-using MelodyRecognitionEngine.Core;
-using MelodyRecognitionEngine.Data;
+using Haru.MelodyDSP.Core;
+using Haru.MelodyDSP.Data;
 using UnityEngine;
 
-namespace MelodyRecognitionEngine.DSP
+namespace Haru.MelodyDSP.DSP
 {
     /// <summary>
     /// Converts a continuous stream of PitchFrames into discrete NoteEvents.

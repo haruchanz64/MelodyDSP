@@ -1,12 +1,12 @@
 using System.Collections.Generic;
-using MelodyRecognitionEngine.Core;
-using MelodyRecognitionEngine.Data;
-using MelodyRecognitionEngine.DSP;
-using MelodyRecognitionEngine.Input;
+using Haru.MelodyDSP.Core;
+using Haru.MelodyDSP.Data;
+using Haru.MelodyDSP.DSP;
+using Haru.MelodyDSP.Input;
 using NUnit.Framework;
 using UnityEngine;
 
-namespace MelodyRecognitionEngine.Tests
+namespace Haru.MelodyDSP.Tests
 {
     public sealed class BurstDspPitchTrackerTests
     {

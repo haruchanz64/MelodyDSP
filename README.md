@@ -1,4 +1,4 @@
-# MelodyRecognitionEngine
+# Haru.MelodyDSP
 
 Real-time Burst-compiled humming and acoustic instrument melody recognition engine for Unity. Players can hum, whistle, play an acoustic instrument into a microphone, or use accessible discrete button inputs; every input modality feeds the same note segmentation, repertoire gating, melody matching, Guided/Learn Mode, and Musical Staff HUD pipeline.
 
@@ -26,7 +26,7 @@ Real-time Burst-compiled humming and acoustic instrument melody recognition engi
   - `MelodyRecognitionController` drop-in scene component with Inspector `UnityEvent`s and BGM ducking hooks (`onListeningStateChanged` / `OnListeningStateChangedEvent`).
   - Optional uGUI `MusicalStaffHUD` (5-line treble staff, live pitch needle, detected note markers, Guided/Learn Mode ghost cues, mic RMS meter, and Hum/Inst/Keys mode buttons).
   - Optional `ProceduralOcarinaSynth` (`OnAudioFilterRead` voices for `Ocarina`, `Flute`, `HarpPluck`, `BellChime`, and `SquareRetro`, pitch-shifted `AudioClip` sample playback, and a 4-note match fanfare).
-  - UI Toolkit `MelodyWorkbenchWindow` (`Tools > HaruChanZ64 > Audio > MelodyRecognitionEngine > Melody Workbench`) with a Live Mic Tuner, Mic/Piano Song Authoring (`C1` to `C7` range), and a deterministic Dry-Run Simulator, plus custom Inspectors for `DetectionProfileAsset` and `SongAsset`.
+  - UI Toolkit `MelodyWorkbenchWindow` (`Tools > Haru > Audio > MelodyDSP > Melody Workbench`) with a Live Mic Tuner, Mic/Piano Song Authoring (`C1` to `C7` range), and a deterministic Dry-Run Simulator, plus custom Inspectors for `DetectionProfileAsset` and `SongAsset`.
 
 ## Requirements
 
@@ -37,7 +37,7 @@ Real-time Burst-compiled humming and acoustic instrument melody recognition engi
   - `com.unity.ugui` (`2.0.0+`)
 - Optional dependencies for specific samples:
   - `com.unity.inputsystem` for the **InputSystem Virtual Instrument Adapter** sample (`ENABLE_INPUT_SYSTEM`)
-  - `com.haruchanz64.common-events-engine` for the **CommonEventsEngine Bridge** sample
+  - `com.haruchanz64.eventscript` for the **Haru.EventScript Bridge** sample
 
 ## Installation
 
@@ -48,7 +48,7 @@ Real-time Burst-compiled humming and acoustic instrument melody recognition engi
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/MelodyRecognitionEngine.git
+https://github.com/haruchanz64/Haru.MelodyDSP.git
 ```
 
 ### Local package
@@ -58,17 +58,17 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.melody-recognition-engine": "file:../Plugins/MelodyRecognitionEngine"
+    "com.haruchanz64.melodydsp": "file:../Plugins/Haru.MelodyDSP"
   }
 }
 ```
 
 ## Quick start
 
-1. Create a pre-wired scene rig from **GameObject > MelodyRecognitionEngine > Create Melody Recognition Rig**. This spawns a `MelodyRecognitionRig` containing `MelodyRecognitionController`, `ProceduralOcarinaSynth`, and a bound child `MusicalStaffHUD`.
-2. Author songs via **Assets > Create > MelodyRecognitionEngine > Song Asset** or open **Tools > HaruChanZ64 > Audio > MelodyRecognitionEngine > Melody Workbench** to record notes from your microphone or click the on-screen piano keys.
-3. Group songs into a library via **Assets > Create > MelodyRecognitionEngine > Song Library** and assign it to `Song Library` on `MelodyRecognitionController`.
-4. *(Optional)* Create custom DSP profiles (**Assets > Create > MelodyRecognitionEngine > Detection Profile**) or bundled instruments (**Assets > Create > MelodyRecognitionEngine > Instrument Asset**) and assign them to the library or controller.
+1. Create a pre-wired scene rig from **GameObject > MelodyDSP > Create Melody Recognition Rig**. This spawns a `MelodyRecognitionRig` containing `MelodyRecognitionController`, `ProceduralOcarinaSynth`, and a bound child `MusicalStaffHUD`.
+2. Author songs via **Assets > Create > MelodyDSP > Song Asset** or open **Tools > Haru > Audio > MelodyDSP > Melody Workbench** to record notes from your microphone or click the on-screen piano keys.
+3. Group songs into a library via **Assets > Create > MelodyDSP > Song Library** and assign it to `Song Library` on `MelodyRecognitionController`.
+4. *(Optional)* Create custom DSP profiles (**Assets > Create > MelodyDSP > Detection Profile**) or bundled instruments (**Assets > Create > MelodyDSP > Instrument Asset**) and assign them to the library or controller.
 5. Wire `onSongMatched` for gameplay reactions and `onListeningStateChanged` to duck background music while listening, enable `Start Listening On Enable` (or call `StartListening()` from code), and enter Play Mode.
 
 ## Core concepts
@@ -92,9 +92,9 @@ Every live microphone session runs through four decoupled stages:
 ### 1. Register songs, duck BGM, and listen for matches
 
 ```csharp
-using MelodyRecognitionEngine.Components;
-using MelodyRecognitionEngine.Core;
-using MelodyRecognitionEngine.Data;
+using Haru.MelodyDSP.Components;
+using Haru.MelodyDSP.Core;
+using Haru.MelodyDSP.Data;
 using UnityEngine;
 
 public sealed class ShrineMelodyListener : MonoBehaviour
@@ -147,8 +147,8 @@ public sealed class ShrineMelodyListener : MonoBehaviour
 ### 2. Equip instruments, run Guided/Learn Mode, and save custom songs
 
 ```csharp
-using MelodyRecognitionEngine.Components;
-using MelodyRecognitionEngine.Data;
+using Haru.MelodyDSP.Components;
+using Haru.MelodyDSP.Data;
 using UnityEngine;
 
 public sealed class SongProgressionManager : MonoBehaviour
@@ -202,7 +202,7 @@ Implement `IAudioCaptureSource` to feed audio from a WebGL JavaScript bridge, na
 
 ```csharp
 using System;
-using MelodyRecognitionEngine.Core;
+using Haru.MelodyDSP.Core;
 using UnityEngine;
 
 public sealed class RingBufferAudioCaptureSource : IAudioCaptureSource
@@ -261,18 +261,18 @@ public sealed class RingBufferAudioCaptureSource : IAudioCaptureSource
 
 | Type | Namespace | Purpose | Built-in implementation |
 | :--- | :--- | :--- | :--- |
-| `IAudioCaptureSource` | `MelodyRecognitionEngine.Core` | Platform-agnostic mono PCM audio stream provider | `UnityMicrophoneCaptureSource`, `AudioClipCaptureSource` |
-| `INoteInputSource` | `MelodyRecognitionEngine.Core` | Unified note onset, pitch frame, and silence-timeout event stream | `MicrophoneNoteInputSource`, `DiscreteNoteInputSource` |
-| `BurstPitchTracker` | `MelodyRecognitionEngine.DSP` | Persistent ring buffer and async/sync scheduler for `PitchDetectionJob` | `BurstPitchTracker` |
-| `NoteSegmenter` | `MelodyRecognitionEngine.DSP` | Median smoothing, vibrato hysteresis, re-articulation, and blip filtering | `NoteSegmenter` |
-| `MelodyMatcher` | `MelodyRecognitionEngine.Matching` | Sliding-window Free Play matching, prefix disambiguation, and Guided/Learn Mode | `MelodyMatcher` |
-| `SongRepertoire` | `MelodyRecognitionEngine.Matching` | Runtime song registry, unlock gating, custom songs, and JSON save/load | `SongRepertoire` |
-| `CustomSongRecorder` | `MelodyRecognitionEngine.Matching` | Captures live `NoteEvent`s into validated custom `SongDefinition`s | `CustomSongRecorder` |
-| `DetectionProfileAsset` | `MelodyRecognitionEngine.Data` | ScriptableObject container for `DetectionProfileConfig` DSP/segmentation presets | `CreateHumPreset`, `CreateInstrumentPreset`, `CreateWhistlePreset` |
-| `InstrumentAsset` | `MelodyRecognitionEngine.Data` | Bundles detection profile, virtual note layout, playback timbre, and optional song library | `InstrumentAsset` |
-| `SongAsset` / `SongLibraryAsset` | `MelodyRecognitionEngine.Data` | Authored song definitions and grouped song/profile collections | `SongAsset`, `SongLibraryAsset` |
-| `MelodyRecognitionController` | `MelodyRecognitionEngine.Components` | Scene controller wiring input sources, matcher, recorder, synth, and Inspector events | `MelodyRecognitionController` |
-| `MusicalStaffHUD` / `ProceduralOcarinaSynth` | `MelodyRecognitionEngine.Presentation` | Optional uGUI 5-line musical staff HUD and procedural/sample feedback synth | `MusicalStaffHUD`, `ProceduralOcarinaSynth` |
+| `IAudioCaptureSource` | `Haru.MelodyDSP.Core` | Platform-agnostic mono PCM audio stream provider | `UnityMicrophoneCaptureSource`, `AudioClipCaptureSource` |
+| `INoteInputSource` | `Haru.MelodyDSP.Core` | Unified note onset, pitch frame, and silence-timeout event stream | `MicrophoneNoteInputSource`, `DiscreteNoteInputSource` |
+| `BurstPitchTracker` | `Haru.MelodyDSP.DSP` | Persistent ring buffer and async/sync scheduler for `PitchDetectionJob` | `BurstPitchTracker` |
+| `NoteSegmenter` | `Haru.MelodyDSP.DSP` | Median smoothing, vibrato hysteresis, re-articulation, and blip filtering | `NoteSegmenter` |
+| `MelodyMatcher` | `Haru.MelodyDSP.Matching` | Sliding-window Free Play matching, prefix disambiguation, and Guided/Learn Mode | `MelodyMatcher` |
+| `SongRepertoire` | `Haru.MelodyDSP.Matching` | Runtime song registry, unlock gating, custom songs, and JSON save/load | `SongRepertoire` |
+| `CustomSongRecorder` | `Haru.MelodyDSP.Matching` | Captures live `NoteEvent`s into validated custom `SongDefinition`s | `CustomSongRecorder` |
+| `DetectionProfileAsset` | `Haru.MelodyDSP.Data` | ScriptableObject container for `DetectionProfileConfig` DSP/segmentation presets | `CreateHumPreset`, `CreateInstrumentPreset`, `CreateWhistlePreset` |
+| `InstrumentAsset` | `Haru.MelodyDSP.Data` | Bundles detection profile, virtual note layout, playback timbre, and optional song library | `InstrumentAsset` |
+| `SongAsset` / `SongLibraryAsset` | `Haru.MelodyDSP.Data` | Authored song definitions and grouped song/profile collections | `SongAsset`, `SongLibraryAsset` |
+| `MelodyRecognitionController` | `Haru.MelodyDSP.Components` | Scene controller wiring input sources, matcher, recorder, synth, and Inspector events | `MelodyRecognitionController` |
+| `MusicalStaffHUD` / `ProceduralOcarinaSynth` | `Haru.MelodyDSP.Presentation` | Optional uGUI 5-line musical staff HUD and procedural/sample feedback synth | `MusicalStaffHUD`, `ProceduralOcarinaSynth` |
 
 ## Included samples
 
@@ -280,7 +280,7 @@ Import any sample directly from the Package Manager **Samples** tab (each sample
 
 - **Playable Ocarina Demo** (`Samples~/OcarinaDemo`): `OcarinaDemoController` registers 6 songs (4 unlocked, 1 locked `song_dawn_chorale` for Guided/Learn Mode, and 1 `AlwaysDiscoverable` secret `song_secret_chime`), spawns `MusicalStaffHUD` with Hum/Inst/Keys mode toggles, ducks any assigned `bgmAudioSource` while listening, and exposes `StartLearnDawnChorale()`, `StartRecordScarecrowSong()`, and `SaveScarecrowSong()`.
 - **InputSystem Virtual Instrument Adapter** (`Samples~/InputSystemAdapter`): `InputSystemVirtualInstrument` maps a configurable list of `com.unity.inputsystem` `InputActionReference`s or keyboard keys (`Z`, `X`, `C`, `V`, `B`, `N`, `M`, `,` mapped to `D4` through `D5` by default) with `Left Shift` (+1 semitone), `Left Ctrl` (-1 semitone), and `[` / `]` octave shift modifiers into `DiscreteNoteInputSource`, and can sync its layout automatically from an equipped `InstrumentAsset`.
-- **CommonEventsEngine Bridge** (`Samples~/CommonEventsBridge`): `MelodyCommonEventsBridge` maps recognized `SongId`s to `CommonEventDirector` event IDs (`TriggerEventById`), global switches (`SetSwitchOn`), or signals (`EmitSignal`). Requires `com.haruchanz64.common-events-engine`.
+- **Haru.EventScript Bridge** (`Samples~/CommonEventsBridge`): `MelodyCommonEventsBridge` maps recognized `SongId`s to `CommonEventDirector` event IDs (`TriggerEventById`), global switches (`SetSwitchOn`), or signals (`EmitSignal`). Requires `com.haruchanz64.eventscript`.
 
 ## Testing
 

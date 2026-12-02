@@ -1,10 +1,10 @@
-using MelodyRecognitionEngine.Core;
-using MelodyRecognitionEngine.Data;
-using MelodyRecognitionEngine.Editor.UI;
+using Haru.MelodyDSP.Core;
+using Haru.MelodyDSP.Data;
+using Haru.MelodyDSP.Editor.UI;
 using UnityEditor;
 using UnityEngine;
 
-namespace MelodyRecognitionEngine.Editor.Inspectors
+namespace Haru.MelodyDSP.Editor.Inspectors
 {
     /// <summary>
     /// Custom Inspector for <see cref="SongAsset"/> providing inline notation editing, relative semitone preview, and a Melody Workbench shortcut.

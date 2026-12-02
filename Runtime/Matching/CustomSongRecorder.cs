@@ -1,10 +1,10 @@
 using System;
 using System.Collections.Generic;
-using MelodyRecognitionEngine.Core;
-using MelodyRecognitionEngine.Data;
+using Haru.MelodyDSP.Core;
+using Haru.MelodyDSP.Data;
 using UnityEngine;
 
-namespace MelodyRecognitionEngine.Matching
+namespace Haru.MelodyDSP.Matching
 {
     /// <summary>
     /// Records live NoteEvents into a validated custom SongDefinition (e.g. Scarecrow's Song)

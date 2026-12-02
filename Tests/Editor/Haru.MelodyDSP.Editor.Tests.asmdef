@@ -1,11 +1,11 @@
 {
-    "name": "MelodyRecognitionEngine.Editor.Tests",
-    "rootNamespace": "MelodyRecognitionEngine.Tests",
+    "name": "Haru.MelodyDSP.Editor.Tests",
+    "rootNamespace": "Haru.MelodyDSP.Tests",
     "references": [
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner",
-        "MelodyRecognitionEngine.Runtime",
-        "MelodyRecognitionEngine.Editor",
+        "Haru.MelodyDSP.Runtime",
+        "Haru.MelodyDSP.Editor",
         "Unity.Burst",
         "Unity.Collections",
         "UnityEngine.UI"

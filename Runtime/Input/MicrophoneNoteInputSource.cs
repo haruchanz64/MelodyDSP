@@ -1,11 +1,11 @@
 using System;
 using System.Collections.Generic;
-using MelodyRecognitionEngine.Core;
-using MelodyRecognitionEngine.Data;
-using MelodyRecognitionEngine.DSP;
+using Haru.MelodyDSP.Core;
+using Haru.MelodyDSP.Data;
+using Haru.MelodyDSP.DSP;
 using UnityEngine;
 
-namespace MelodyRecognitionEngine.Input
+namespace Haru.MelodyDSP.Input
 {
     /// <summary>
     /// Bridges an IAudioCaptureSource through BurstPitchTracker and NoteSegmenter

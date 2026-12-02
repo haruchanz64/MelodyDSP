@@ -1,12 +1,12 @@
 using System;
 using System.Collections.Generic;
-using MelodyRecognitionEngine.Core;
-using MelodyRecognitionEngine.Data;
+using Haru.MelodyDSP.Core;
+using Haru.MelodyDSP.Data;
 using Unity.Collections;
 using Unity.Jobs;
 using UnityEngine;
 
-namespace MelodyRecognitionEngine.DSP
+namespace Haru.MelodyDSP.DSP
 {
     /// <summary>
     /// Allocation-free manager for Burst-compiled pitch analysis.

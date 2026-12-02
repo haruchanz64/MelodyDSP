@@ -1,14 +1,14 @@
 using System.Collections.Generic;
-using MelodyRecognitionEngine.Components;
-using MelodyRecognitionEngine.Core;
-using MelodyRecognitionEngine.Data;
-using MelodyRecognitionEngine.Input;
-using MelodyRecognitionEngine.Matching;
-using MelodyRecognitionEngine.Presentation;
+using Haru.MelodyDSP.Components;
+using Haru.MelodyDSP.Core;
+using Haru.MelodyDSP.Data;
+using Haru.MelodyDSP.Input;
+using Haru.MelodyDSP.Matching;
+using Haru.MelodyDSP.Presentation;
 using NUnit.Framework;
 using UnityEngine;
 
-namespace MelodyRecognitionEngine.Tests
+namespace Haru.MelodyDSP.Tests
 {
     public sealed class RepertoireAndIntegrationTests
     {

@@ -1,8 +1,8 @@
 {
-    "name": "MelodyRecognitionEngine.Editor",
-    "rootNamespace": "MelodyRecognitionEngine.Editor",
+    "name": "Haru.MelodyDSP.Editor",
+    "rootNamespace": "Haru.MelodyDSP.Editor",
     "references": [
-        "MelodyRecognitionEngine.Runtime",
+        "Haru.MelodyDSP.Runtime",
         "Unity.Burst",
         "Unity.Collections",
         "UnityEngine.UI"

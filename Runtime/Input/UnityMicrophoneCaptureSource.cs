@@ -1,8 +1,8 @@
 using System;
-using MelodyRecognitionEngine.Core;
+using Haru.MelodyDSP.Core;
 using UnityEngine;
 
-namespace MelodyRecognitionEngine.Input
+namespace Haru.MelodyDSP.Input
 {
     /// <summary>
     /// Platform microphone capture backed by UnityEngine.Microphone (Desktop, Mobile, XR).
@@ -92,13 +92,13 @@ namespace MelodyRecognitionEngine.Input
             if (_isCapturing) return true;
 
 #if UNITY_WEBGL && !UNITY_EDITOR
-            Debug.LogWarning("[MelodyRecognitionEngine] UnityEngine.Microphone is not supported on WebGL. Supply a custom IAudioCaptureSource.");
+            Debug.LogWarning("[Haru.MelodyDSP] UnityEngine.Microphone is not supported on WebGL. Supply a custom IAudioCaptureSource.");
             return false;
 #else
             string[] devices = Microphone.devices;
             if (devices == null || devices.Length == 0)
             {
-                Debug.LogWarning("[MelodyRecognitionEngine] No microphone input devices detected.");
+                Debug.LogWarning("[Haru.MelodyDSP] No microphone input devices detected.");
                 return false;
             }
 
@@ -130,7 +130,7 @@ namespace MelodyRecognitionEngine.Input
             _micClip = Microphone.Start(_activeDevice, true, _clipLengthSeconds, _sampleRate);
             if (_micClip == null)
             {
-                Debug.LogWarning($"[MelodyRecognitionEngine] Failed to start microphone '{_activeDevice}'.");
+                Debug.LogWarning($"[Haru.MelodyDSP] Failed to start microphone '{_activeDevice}'.");
                 return false;
             }
 

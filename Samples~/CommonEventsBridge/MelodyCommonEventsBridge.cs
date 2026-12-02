@@ -1,21 +1,21 @@
 using System;
 using System.Collections.Generic;
-using CommonEventsEngine.Components;
-using MelodyRecognitionEngine.Components;
-using MelodyRecognitionEngine.Core;
+using Haru.EventScript.Components;
+using Haru.MelodyDSP.Components;
+using Haru.MelodyDSP.Core;
 using UnityEngine;
 
-namespace MelodyRecognitionEngine.Samples.CommonEventsBridge
+namespace Haru.MelodyDSP.Samples.CommonEventsBridge
 {
     /// <summary>
-    /// Optional bridge connecting MelodyRecognitionController song matches to CommonEventsEngine
+    /// Optional bridge connecting MelodyRecognitionController song matches to Haru.EventScript
     /// (triggering CommonEventAssets by ID, toggling Switches, or emitting Signals).
-    /// Requires com.haruchanz64.common-events-engine in the host project.
+    /// Requires com.haruchanz64.eventscript in the host project.
     /// </summary>
     public sealed class MelodyCommonEventsBridge : MonoBehaviour
     {
         /// <summary>
-        /// Maps a recognized song ID to optional CommonEventsEngine switch, signal, and event actions.
+        /// Maps a recognized song ID to optional Haru.EventScript switch, signal, and event actions.
         /// </summary>
         [Serializable]
         public struct SongEventBinding

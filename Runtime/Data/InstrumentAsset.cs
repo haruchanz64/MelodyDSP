@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
-using MelodyRecognitionEngine.Core;
+using Haru.MelodyDSP.Core;
 using UnityEngine;
 
-namespace MelodyRecognitionEngine.Data
+namespace Haru.MelodyDSP.Data
 {
     /// <summary>
     /// Built-in procedural synthesis voices for discrete/virtual instrument playback.
@@ -165,7 +165,7 @@ namespace MelodyRecognitionEngine.Data
     /// (any count of chromatic/diatonic notes), optional instrument-specific SongLibraryAsset,
     /// and AudioClip or procedural playback timbre.
     /// </summary>
-    [CreateAssetMenu(menuName = "MelodyRecognitionEngine/Instrument Asset", fileName = "NewInstrumentAsset")]
+    [CreateAssetMenu(menuName = "Haru/MelodyDSP/Instrument Asset", fileName = "NewInstrumentAsset")]
     public sealed class InstrumentAsset : ScriptableObject
     {
         [Header("Identity")]

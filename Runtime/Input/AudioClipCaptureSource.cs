@@ -1,8 +1,8 @@
 using System;
-using MelodyRecognitionEngine.Core;
+using Haru.MelodyDSP.Core;
 using UnityEngine;
 
-namespace MelodyRecognitionEngine.Input
+namespace Haru.MelodyDSP.Input
 {
     /// <summary>
     /// Feeds a Unity AudioClip or raw mono float[] PCM buffer through IAudioCaptureSource

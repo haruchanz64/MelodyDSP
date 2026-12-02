@@ -1,14 +1,14 @@
 using System;
 using System.Collections.Generic;
-using MelodyRecognitionEngine.Components;
-using MelodyRecognitionEngine.Core;
-using MelodyRecognitionEngine.Data;
+using Haru.MelodyDSP.Components;
+using Haru.MelodyDSP.Core;
+using Haru.MelodyDSP.Data;
 using UnityEngine;
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
 #endif
 
-namespace MelodyRecognitionEngine.Samples.InputSystemAdapter
+namespace Haru.MelodyDSP.Samples.InputSystemAdapter
 {
     /// <summary>
     /// Data-driven Unity Input System adapter mapping any number of InputActionReferences
