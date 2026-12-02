@@ -26,7 +26,7 @@ Real-time Burst-compiled humming and acoustic instrument melody recognition engi
   - `MelodyRecognitionController` drop-in scene component with Inspector `UnityEvent`s and BGM ducking hooks (`onListeningStateChanged` / `OnListeningStateChangedEvent`).
   - Optional uGUI `MusicalStaffHUD` (5-line treble staff, live pitch needle, detected note markers, Guided/Learn Mode ghost cues, mic RMS meter, and Hum/Inst/Keys mode buttons).
   - Optional `ProceduralOcarinaSynth` (`OnAudioFilterRead` voices for `Ocarina`, `Flute`, `HarpPluck`, `BellChime`, and `SquareRetro`, pitch-shifted `AudioClip` sample playback, and a 4-note match fanfare).
-  - UI Toolkit `MelodyWorkbenchWindow` (`Tools > Haru > Audio > MelodyDSP > Melody Workbench`) with a Live Mic Tuner, Mic/Piano Song Authoring (`C1` to `C7` range), and a deterministic Dry-Run Simulator, plus custom Inspectors for `DetectionProfileAsset` and `SongAsset`.
+  - UI Toolkit `MelodyWorkbenchWindow` (`Tools > MelodyDSP > Melody Workbench`) with a Live Mic Tuner, Mic/Piano Song Authoring (`C1` to `C7` range), and a deterministic Dry-Run Simulator, plus custom Inspectors for `DetectionProfileAsset` and `SongAsset`.
 
 ## Requirements
 
@@ -66,7 +66,7 @@ Add the package path to `Packages/manifest.json`:
 ## Quick start
 
 1. Create a pre-wired scene rig from **GameObject > MelodyDSP > Create Melody Recognition Rig**. This spawns a `MelodyRecognitionRig` containing `MelodyRecognitionController`, `ProceduralOcarinaSynth`, and a bound child `MusicalStaffHUD`.
-2. Author songs via **Assets > Create > MelodyDSP > Song Asset** or open **Tools > Haru > Audio > MelodyDSP > Melody Workbench** to record notes from your microphone or click the on-screen piano keys.
+2. Author songs via **Assets > Create > MelodyDSP > Song Asset** or open **Tools > MelodyDSP > Melody Workbench** to record notes from your microphone or click the on-screen piano keys.
 3. Group songs into a library via **Assets > Create > MelodyDSP > Song Library** and assign it to `Song Library` on `MelodyRecognitionController`.
 4. *(Optional)* Create custom DSP profiles (**Assets > Create > MelodyDSP > Detection Profile**) or bundled instruments (**Assets > Create > MelodyDSP > Instrument Asset**) and assign them to the library or controller.
 5. Wire `onSongMatched` for gameplay reactions and `onListeningStateChanged` to duck background music while listening, enable `Start Listening On Enable` (or call `StartListening()` from code), and enter Play Mode.

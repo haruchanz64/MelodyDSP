@@ -6,7 +6,7 @@ namespace Haru.MelodyDSP.Data
     /// <summary>
     /// Collection of SongAssets and default Hum/Instrument/Whistle DetectionProfileAssets.
     /// </summary>
-    [CreateAssetMenu(menuName = "Haru/MelodyDSP/Song Library", fileName = "NewSongLibrary")]
+    [CreateAssetMenu(menuName = "MelodyDSP/Song Library", fileName = "NewSongLibrary")]
     public sealed class SongLibraryAsset : ScriptableObject
     {
         [Header("Songs")]

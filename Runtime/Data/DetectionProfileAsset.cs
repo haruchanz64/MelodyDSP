@@ -191,7 +191,7 @@ namespace Haru.MelodyDSP.Data
     /// <summary>
     /// ScriptableObject wrapper for swappable Hum, Instrument, Whistle, or Custom DSP profiles.
     /// </summary>
-    [CreateAssetMenu(menuName = "Haru/MelodyDSP/Detection Profile", fileName = "NewDetectionProfile")]
+    [CreateAssetMenu(menuName = "MelodyDSP/Detection Profile", fileName = "NewDetectionProfile")]
     public sealed class DetectionProfileAsset : ScriptableObject
     {
         [SerializeField] private DetectionPresetKind presetKind = DetectionPresetKind.Hum;

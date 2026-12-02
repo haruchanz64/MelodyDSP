@@ -165,7 +165,7 @@ namespace Haru.MelodyDSP.Data
     /// (any count of chromatic/diatonic notes), optional instrument-specific SongLibraryAsset,
     /// and AudioClip or procedural playback timbre.
     /// </summary>
-    [CreateAssetMenu(menuName = "Haru/MelodyDSP/Instrument Asset", fileName = "NewInstrumentAsset")]
+    [CreateAssetMenu(menuName = "MelodyDSP/Instrument Asset", fileName = "NewInstrumentAsset")]
     public sealed class InstrumentAsset : ScriptableObject
     {
         [Header("Identity")]

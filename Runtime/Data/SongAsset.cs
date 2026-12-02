@@ -217,7 +217,7 @@ namespace Haru.MelodyDSP.Data
     /// <summary>
     /// ScriptableObject song asset authored in the Unity Inspector or Melody Workbench.
     /// </summary>
-    [CreateAssetMenu(menuName = "Haru/MelodyDSP/Song Asset", fileName = "NewSongAsset")]
+    [CreateAssetMenu(menuName = "MelodyDSP/Song Asset", fileName = "NewSongAsset")]
     public sealed class SongAsset : ScriptableObject
     {
         [SerializeField] private SongDefinition definition = new SongDefinition

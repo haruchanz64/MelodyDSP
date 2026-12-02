@@ -72,7 +72,7 @@ namespace Haru.MelodyDSP.Editor.UI
         /// <summary>
         /// Opens or focuses the UI Toolkit Melody Workbench window from the Unity Tools menu.
         /// </summary>
-        [MenuItem("Tools/Haru/Audio/MelodyDSP/Melody Workbench", false, 120)]
+        [MenuItem("Tools/MelodyDSP/Melody Workbench", false, 120)]
         public static void OpenWindow()
         {
             var window = GetWindow<MelodyWorkbenchWindow>();
