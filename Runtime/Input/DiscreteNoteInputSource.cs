@@ -1,8 +1,8 @@
 using System;
-using Haru.MelodyDSP.Core;
+using MelodyDSP.Core;
 using UnityEngine;
 
-namespace Haru.MelodyDSP.Input
+namespace MelodyDSP.Input
 {
     /// <summary>
     /// Discrete note input provider for controller buttons, keyboard keys, on-screen virtual keys,

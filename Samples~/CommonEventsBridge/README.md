@@ -1,4 +1,4 @@
-# Haru.EventScript Bridge Sample
+# EventScript Bridge Sample
 
-Import this sample when using **`com.haruchanz64.eventscript`** alongside **`Haru.MelodyDSP`**.
+Import this sample when using **`com.haruchanz64.eventscript`** alongside **`MelodyDSP`**.
 Attach `MelodyCommonEventsBridge` to map recognized `SongId`s to `CommonEventDirector` event IDs, global Switches, or Signals.

@@ -1,10 +1,10 @@
 using System.Collections.Generic;
-using Haru.MelodyDSP.Core;
-using Haru.MelodyDSP.Data;
-using Haru.MelodyDSP.Matching;
+using MelodyDSP.Core;
+using MelodyDSP.Data;
+using MelodyDSP.Matching;
 using NUnit.Framework;
 
-namespace Haru.MelodyDSP.Tests
+namespace MelodyDSP.Tests
 {
     public sealed class MelodyMatcherTests
     {

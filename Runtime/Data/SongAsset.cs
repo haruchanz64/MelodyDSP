@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
-using Haru.MelodyDSP.Core;
+using MelodyDSP.Core;
 using UnityEngine;
 
-namespace Haru.MelodyDSP.Data
+namespace MelodyDSP.Data
 {
     /// <summary>
     /// Single note step inside a song definition.

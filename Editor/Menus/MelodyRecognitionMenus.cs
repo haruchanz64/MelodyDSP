@@ -1,12 +1,12 @@
-using Haru.MelodyDSP.Components;
-using Haru.MelodyDSP.Presentation;
+using MelodyDSP.Components;
+using MelodyDSP.Presentation;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.MelodyDSP.Editor.Menus
+namespace MelodyDSP.Editor.Menus
 {
     /// <summary>
-    /// Unity Editor menu commands for creating pre-wired Haru.MelodyDSP scene rigs.
+    /// Unity Editor menu commands for creating pre-wired MelodyDSP scene rigs.
     /// </summary>
     public static class MelodyRecognitionMenus
     {

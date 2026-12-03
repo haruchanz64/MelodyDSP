@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
-using Haru.MelodyDSP.Data;
+using MelodyDSP.Data;
 using UnityEngine;
 
-namespace Haru.MelodyDSP.Matching
+namespace MelodyDSP.Matching
 {
     /// <summary>
     /// Runtime song registry managing unlock gating, AlwaysDiscoverable secret songs,

@@ -1,9 +1,9 @@
-using Haru.MelodyDSP.Core;
-using Haru.MelodyDSP.Data;
+using MelodyDSP.Core;
+using MelodyDSP.Data;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.MelodyDSP.Editor.Inspectors
+namespace MelodyDSP.Editor.Inspectors
 {
     /// <summary>
     /// Custom Inspector for <see cref="DetectionProfileAsset"/> adding quick preset buttons for Hum, Instrument, and Whistle defaults.

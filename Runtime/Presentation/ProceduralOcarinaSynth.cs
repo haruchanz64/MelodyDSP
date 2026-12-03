@@ -1,9 +1,9 @@
 using System;
-using Haru.MelodyDSP.Core;
-using Haru.MelodyDSP.Data;
+using MelodyDSP.Core;
+using MelodyDSP.Data;
 using UnityEngine;
 
-namespace Haru.MelodyDSP.Presentation
+namespace MelodyDSP.Presentation
 {
     /// <summary>
     /// Lightweight procedural and sample-backed instrument synthesizer.

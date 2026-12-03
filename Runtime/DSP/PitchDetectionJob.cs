@@ -1,11 +1,11 @@
 using System;
-using Haru.MelodyDSP.Core;
+using MelodyDSP.Core;
 using Unity.Burst;
 using Unity.Collections;
 using Unity.Jobs;
 using UnityEngine;
 
-namespace Haru.MelodyDSP.DSP
+namespace MelodyDSP.DSP
 {
     /// <summary>
     /// Burst-compiled monophonic pitch detection job implementing:

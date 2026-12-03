@@ -1,10 +1,10 @@
-using Haru.MelodyDSP.Components;
-using Haru.MelodyDSP.Core;
-using Haru.MelodyDSP.Data;
-using Haru.MelodyDSP.Presentation;
+using MelodyDSP.Components;
+using MelodyDSP.Core;
+using MelodyDSP.Data;
+using MelodyDSP.Presentation;
 using UnityEngine;
 
-namespace Haru.MelodyDSP.Samples.OcarinaDemo
+namespace MelodyDSP.Samples.OcarinaDemo
 {
     /// <summary>
     /// Ready-to-run 6-song demo controller showcasing Hum Mode, Instrument Mode, Whistle Mode,

@@ -1,6 +1,6 @@
 {
-    "name": "Haru.MelodyDSP.Runtime",
-    "rootNamespace": "Haru.MelodyDSP",
+    "name": "MelodyDSP.Runtime",
+    "rootNamespace": "MelodyDSP",
     "references": [
         "Unity.Burst",
         "Unity.Collections",

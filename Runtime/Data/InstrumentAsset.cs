@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
-using Haru.MelodyDSP.Core;
+using MelodyDSP.Core;
 using UnityEngine;
 
-namespace Haru.MelodyDSP.Data
+namespace MelodyDSP.Data
 {
     /// <summary>
     /// Built-in procedural synthesis voices for discrete/virtual instrument playback.

@@ -1,7 +1,7 @@
 {
   "name": "com.haruchanz64.melodydsp",
   "version": "1.0.1",
-  "displayName": "Haru MelodyDSP",
+  "displayName": "MelodyDSP",
   "description": "Real-time Burst-compiled humming and acoustic instrument melody recognition for Unity with YIN/MPM pitch tracking, relative/absolute matching, staff HUD, and editor debugger.",
   "unity": "6000.0",
   "license": "MIT",
@@ -28,17 +28,17 @@
   },
   "samples": [
     {
-      "displayName": "Haru MelodyDSP",
+      "displayName": "MelodyDSP",
       "description": "Real-time Burst-compiled humming and acoustic instrument melody recognition for Unity with YIN/MPM pitch tracking, relative/absolute matching, staff HUD, and editor debugger.",
       "path": "Samples~/OcarinaDemo"
     },
     {
-      "displayName": "Haru MelodyDSP",
+      "displayName": "MelodyDSP",
       "description": "Real-time Burst-compiled humming and acoustic instrument melody recognition for Unity with YIN/MPM pitch tracking, relative/absolute matching, staff HUD, and editor debugger.",
       "path": "Samples~/InputSystemAdapter"
     },
     {
-      "displayName": "Haru MelodyDSP",
+      "displayName": "MelodyDSP",
       "description": "Real-time Burst-compiled humming and acoustic instrument melody recognition for Unity with YIN/MPM pitch tracking, relative/absolute matching, staff HUD, and editor debugger.",
       "path": "Samples~/CommonEventsBridge"
     }

@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Haru.MelodyDSP.Core
+namespace MelodyDSP.Core
 {
     /// <summary>
     /// Pitch conversion, musical notation parsing, and treble-staff coordinate math.

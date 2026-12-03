@@ -1,11 +1,11 @@
 using System.Collections.Generic;
-using Haru.MelodyDSP.Components;
-using Haru.MelodyDSP.Core;
-using Haru.MelodyDSP.Data;
+using MelodyDSP.Components;
+using MelodyDSP.Core;
+using MelodyDSP.Data;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Haru.MelodyDSP.Presentation
+namespace MelodyDSP.Presentation
 {
     /// <summary>
     /// Optional drop-in uGUI 5-line Musical Staff HUD driven exclusively by MelodyRecognitionController events.

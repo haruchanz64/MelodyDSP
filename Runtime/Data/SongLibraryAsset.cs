@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Haru.MelodyDSP.Data
+namespace MelodyDSP.Data
 {
     /// <summary>
     /// Collection of SongAssets and default Hum/Instrument/Whistle DetectionProfileAssets.

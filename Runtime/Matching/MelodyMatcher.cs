@@ -1,10 +1,10 @@
 using System;
 using System.Collections.Generic;
-using Haru.MelodyDSP.Core;
-using Haru.MelodyDSP.Data;
+using MelodyDSP.Core;
+using MelodyDSP.Data;
 using UnityEngine;
 
-namespace Haru.MelodyDSP.Matching
+namespace MelodyDSP.Matching
 {
     /// <summary>
     /// Core melody recognition state machine supporting:

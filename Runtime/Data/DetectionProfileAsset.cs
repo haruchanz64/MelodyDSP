@@ -1,8 +1,8 @@
 using System;
-using Haru.MelodyDSP.Core;
+using MelodyDSP.Core;
 using UnityEngine;
 
-namespace Haru.MelodyDSP.Data
+namespace MelodyDSP.Data
 {
     /// <summary>
     /// Pure blittable/serializable DSP and note-segmentation configuration.
